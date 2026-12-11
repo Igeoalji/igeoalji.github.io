@@ -11,13 +11,14 @@
 </style>
 </head>
 <body>
-<iframe id="fr" src="./index.html" height="900"></iframe>
+<iframe id="fr" src="./index.html?v=2" height="900"></iframe>
 <pre id="out">checking…</pre>
 <script>
   var fr = document.getElementById('fr');
   fr.addEventListener('load', function () {
     try {
-      var h = fr.contentDocument.documentElement.scrollHeight;
+      var d = fr.contentDocument;
+      var h = Math.ceil((d.body.getBoundingClientRect().height) || d.documentElement.scrollHeight);
       fr.style.height = h + 'px';
     } catch (e) { document.getElementById('out').textContent = 'iframe read error: ' + e; }
   });
