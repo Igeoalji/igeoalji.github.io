@@ -497,7 +497,7 @@
     card.innerHTML =
       '<p class="ccount">컬렉션 상품 ' + items.length + '개</p>' +
       '<h2 class="ctitle">' + esc(group.label) + '</h2>' +
-      '<div class="cgrid" tabindex="0" role="group" aria-label="' + esc(group.label) + ' 상품 ' + items.length + '개, 좌우로 넘겨 보기">' + tiles + '</div>' +
+      '<div class="cgrid"' + (hasMore ? ' tabindex="0" role="group" aria-label="' + esc(group.label) + ' 상품 ' + items.length + '개, 좌우로 넘겨 보기"' : '') + '>' + tiles + '</div>' +
       (hasMore
         ? '<button class="more" type="button" aria-expanded="false">' +
           '<span class="mlabel">상품 펼쳐보기</span><span class="chev" aria-hidden="true">∨</span></button>'
@@ -510,8 +510,14 @@
         btn.setAttribute('aria-expanded', String(open));
         btn.querySelector('.mlabel').textContent = open ? '접기' : '상품 펼쳐보기';
         btn.querySelector('.chev').textContent = open ? '∧' : '∨';
-        if (!open) {
+        if (open) {
+          track.removeAttribute('tabindex');
+          track.setAttribute('role', 'group');
+          track.setAttribute('aria-label', group.label + ' 상품 ' + items.length + '개 전체');
+        } else {
           // 접으면 다시 첫 3개부터 보이는 스와이프 1줄 상태로
+          track.setAttribute('tabindex', '0');
+          track.setAttribute('aria-label', group.label + ' 상품 ' + items.length + '개, 좌우로 넘겨 보기');
           track.scrollLeft = 0;
           if (card.getBoundingClientRect().top < 64) {
             card.scrollIntoView({block: 'start'});
