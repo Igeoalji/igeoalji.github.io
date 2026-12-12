@@ -567,9 +567,15 @@
 
   /* ── 상품 탭 ── */
   function productCard(p) {
-    var el = document.createElement('article');
+    // 카드 전체가 하나의 쿠팡 파트너스 링크다(중첩 <a> 없이 카드를 <a>로 만들고
+    // 안의 '쿠팡에서 확인하기'는 모양만 같은 <span>으로 둔다).
+    var el = document.createElement('a');
     el.className = 'pcard';
     el.id = 'p' + p.no;
+    el.href = p.link || '#';
+    el.target = '_blank';
+    el.rel = 'noopener noreferrer sponsored';
+    el.setAttribute('aria-label', p.no + '번 ' + p.name + ' 쿠팡에서 확인하기');
     var num = '#' + p.no;
     var img = p.image
       ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">'
@@ -588,8 +594,8 @@
           '<h3 class="ptitle"><span class="sr">' + esc(p.no) + '번 상품 </span>' + esc(p.name) + '</h3></div>' +
         (note ? '<p class="pnote">' + note + '</p>' : '') +
         '<div class="prow">' + priceRow + (dn ? '<span class="pdate">' + esc(dn) + '</span>' : '') + '</div>' +
-        '<a class="cta"' + linkAttrs(p) + ' aria-label="' + esc(p.no + '번 ' + p.name + ' 쿠팡에서 확인하기') + '">' +
-          '쿠팡에서 확인하기 <span class="arr" aria-hidden="true">↗</span></a>' +
+        '<span class="cta">' +
+          '쿠팡에서 확인하기 <span class="arr" aria-hidden="true">↗</span></span>' +
       '</div>';
 
     el._hay = norm([p.name, p.detail, p.meta, (p.keywords || []).join(' '), CAT_LABEL[p.cat] || ''].join(' '));
