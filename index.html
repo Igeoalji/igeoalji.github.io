@@ -425,6 +425,10 @@
   function linkAttrs(p) {
     return ' href="' + esc(p.link || '#') + '" target="_blank" rel="noopener noreferrer sponsored"';
   }
+  function noVal(p) {
+    var n = Number(p && p.no);
+    return isFinite(n) ? n : -Infinity;
+  }
   function dateNote(p) {
     if (!p.checked) return '';
     var m = String(p.checked).match(/(\d{2})-(\d{2})$/);
@@ -484,22 +488,29 @@
     }
     collEmpty.hidden = true;
 
+    // products는 최신 번호(no) 내림차순으로 정렬된 상태 → 각 컬렉션 안의 상품도 최신순
     var groups = [];
     var byKey = {};
     products.forEach(function (p) {
       var key = CAT_LABEL[p.cat] ? p.cat : 'etc';
       if (!byKey[key]) {
-        byKey[key] = {key: key, label: key === 'etc' ? '기타' : CAT_LABEL[key], items: []};
+        byKey[key] = {key: key, label: key === 'etc' ? '기타' : CAT_LABEL[key], items: [], maxNo: -Infinity};
         groups.push(byKey[key]);
       }
       byKey[key].items.push(p);
+      var n = noVal(p);
+      if (n > byKey[key].maxNo) byKey[key].maxNo = n;
     });
     function order(key) {
       if (key === 'etc') return 99;
       for (var i = 0; i < CATS.length; i++) if (CATS[i].key === key) return i;
       return 98;
     }
-    groups.sort(function (a, b) { return order(a.key) - order(b.key); });
+    // 컬렉션 카드 순서: 가장 최신 상품(최대 no)을 담은 컬렉션이 맨 위, 그 아래로 max(no) 내림차순
+    groups.sort(function (a, b) {
+      if (b.maxNo !== a.maxNo) return b.maxNo - a.maxNo;
+      return order(a.key) - order(b.key);
+    });
 
     var frag = document.createDocumentFragment();
     groups.forEach(function (g) { frag.appendChild(collectionCard(g)); });
@@ -564,9 +575,10 @@
     searchbar.hidden = false;
 
     var raw = input.value.trim();
-    var q = norm(raw).replace(/번/g, '');
+    // "30", "30번", "#30" 모두 같은 번호로 인식
+    var q = norm(raw).replace(/[#번]/g, '');
     var isNum = /^\d+$/.test(q);
-    var tokens = norm(raw).replace(/번/g, ' ').split(/\s+/).filter(Boolean);
+    var tokens = norm(raw).replace(/[#번]/g, ' ').split(/\s+/).filter(Boolean);
     var shown = 0;
     var firstMatch = null;
 
@@ -684,6 +696,16 @@
     .then(function (d) {
       products = Array.isArray(d) ? d : ((d && Array.isArray(d.products)) ? d.products : []);
       products = products.filter(function (p) { return p && p.no != null && p.name; });
+      // 최신 상품이 항상 위로: no 내림차순(30 → 1). 같은 번호면 나중에 추가된 항목이 먼저.
+      // products.json은 등록한 순서 그대로 두어도 되고, 새 상품(31, 32 …)은 자동으로 맨 위에 온다.
+      products = products
+        .map(function (p, i) { return {p: p, i: i}; })
+        .sort(function (a, b) {
+          var d = noVal(b.p) - noVal(a.p);
+          if (d) return d;
+          return b.i - a.i;
+        })
+        .map(function (x) { return x.p; });
       buildCollections();
       buildProducts();
       if (!products.length) emptyShop();
