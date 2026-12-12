@@ -108,6 +108,11 @@
     border-bottom:1px solid var(--line);
   }
   .tabs{display:flex;height:52px;padding:0 16px;max-width:720px}
+  /* 탭 바로 아래 공통 검색창 — 컬렉션·상품 어느 탭에서든 맨 위에서 바로 검색 */
+  .searchwrap{
+    max-width:720px;margin:0 auto;
+    padding:7px 16px 10px;
+  }
   .tab{
     flex:1 1 0;
     position:relative;
@@ -132,7 +137,7 @@
     border-radius:var(--radius);
     box-shadow:var(--shadow);
     padding:18px 16px 16px;
-    scroll-margin-top:70px;
+    scroll-margin-top:124px;
   }
   .ccount{
     margin:0;font-size:12.5px;font-weight:800;color:var(--accent);letter-spacing:-.1px;
@@ -179,6 +184,17 @@
     font-size:13px;font-weight:800;color:#b9bfc7;letter-spacing:-.2px;
     background:linear-gradient(180deg,#f7f7f8,#f1f2f4);
   }
+  /* 컬렉션 타일 썸네일 좌상단 번호 배지 (사진 위에서도 읽히게 어두운 반투명) */
+  .thumb .tbadge{
+    position:absolute;left:5px;top:5px;z-index:2;
+    min-width:20px;height:20px;padding:0 5px;
+    display:inline-flex;align-items:center;justify-content:center;
+    background:rgba(23,25,28,.72);
+    color:#fff;font-size:10.5px;font-weight:800;letter-spacing:-.1px;
+    border-radius:6px;
+    box-shadow:0 1px 3px rgba(17,24,39,.22);
+    -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  }
   .tname{
     margin:8px 1px 0;font-size:12.5px;line-height:1.42;color:#2b2f34;
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
@@ -198,11 +214,6 @@
   .more:active{background:#fafafb}
 
   /* ── 상품 ── */
-  .searchbar{
-    position:sticky;top:52px;z-index:15;
-    background:var(--bg);
-    padding:0 0 12px;
-  }
   .searchfield{position:relative;display:flex;align-items:center}
   .searchfield .sico{
     position:absolute;left:14px;width:18px;height:18px;pointer-events:none;color:#9aa1aa;
@@ -210,7 +221,7 @@
   #q{
     width:100%;height:48px;
     padding:0 44px 0 40px;
-    font-size:15px;font-family:inherit;color:var(--text);
+    font-size:16px;font-family:inherit;color:var(--text);
     background:var(--card);
     border:1px solid var(--line2);
     border-radius:14px;
@@ -218,6 +229,9 @@
     -webkit-appearance:none;appearance:none;
   }
   #q::placeholder{color:#a6acb4}
+  /* 브라우저 기본 지우기 버튼은 숨기고(#clear 하나만) — iOS는 16px 미만에서 포커스 시 확대되므로 16px 유지 */
+  #q::-webkit-search-cancel-button,
+  #q::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
   #q:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,90,60,.12)}
   #clear{
     position:absolute;right:9px;width:30px;height:30px;border:0;border-radius:50%;
@@ -234,7 +248,7 @@
     display:flex;gap:12px;
     background:var(--card);border-radius:16px;box-shadow:var(--shadow);
     padding:12px;
-    scroll-margin-top:120px;
+    scroll-margin-top:176px;
   }
   .pcard[hidden]{display:none}
   .pcard.flash{animation:flash 1.4s ease}
@@ -348,6 +362,17 @@
     <button class="tab" id="tab-products" type="button" role="tab"
             aria-controls="panel-products" aria-selected="false">상품</button>
   </div>
+  <div class="searchwrap" id="searchwrap">
+    <div class="searchfield">
+      <svg class="sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>
+      </svg>
+      <label class="sr" for="q">상품 번호 또는 이름으로 검색</label>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
+             placeholder="번호(1, 1번) 또는 상품명으로 찾기">
+      <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+  </div>
 </nav>
 
 <main class="shell">
@@ -361,18 +386,6 @@
   </section>
 
   <section id="panel-products" role="tabpanel" aria-labelledby="tab-products" tabindex="0" hidden>
-    <div class="searchbar" id="searchbar">
-      <div class="searchfield">
-        <svg class="sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>
-        </svg>
-        <label class="sr" for="q">상품 번호 또는 이름으로 검색</label>
-        <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
-               placeholder="번호(1, 1번) 또는 상품명으로 찾기">
-        <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
-      </div>
-    </div>
-
     <p class="count" id="count" role="status" aria-live="polite"></p>
     <div class="plist" id="plist"></div>
 
@@ -439,11 +452,12 @@
   var prodEmpty = document.getElementById('prod-empty');
   var noResult = document.getElementById('no-result');
   var noResultTitle = document.getElementById('no-result-title');
-  var searchbar = document.getElementById('searchbar');
+  var searchwrap = document.getElementById('searchwrap');
   var countEl = document.getElementById('count');
   var plist = document.getElementById('plist');
   var input = document.getElementById('q');
   var clearBtn = document.getElementById('clear');
+  var resetBtn = document.getElementById('reset');
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -457,6 +471,137 @@
   }
   function norm(s) {
     return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '');
+  }
+
+  /* ── 검색어 보강: 숫자 ↔ 한글 발음, 띄어쓰기 무시 ──
+     쇼츠 음성을 듣고 '팔포켓'·'이세대'·'오일이'처럼 적어도 '8포켓'·'2세대'·'512'가 걸린다. */
+  var KR_DIGIT = ['공', '일', '이', '삼', '사', '오', '육', '칠', '팔', '구'];
+  var KR_DIGIT_MAP = {'공': '0', '영': '0', '일': '1', '이': '2', '삼': '3', '사': '4', '오': '5', '육': '6', '칠': '7', '팔': '8', '구': '9'};
+  var KR_WORD_MAP = [
+    ['원플러스원', '1+1'], ['원더원', '1+1'],
+    ['투플러스원', '2+1'], ['투피스', '2피스'], ['투세대', '2세대']
+  ];
+
+  function uniq(arr) {
+    var seen = {}, out = [];
+    arr.forEach(function (v) {
+      if (v && !seen[v]) { seen[v] = 1; out.push(v); }
+    });
+    return out;
+  }
+
+  // 8 → 팔, 12 → 십이, 512 → 오백십이 …
+  function sinoKorean(n) {
+    if (!isFinite(n) || n <= 0 || n > 9999) return '';
+    var d = ['', '일', '이', '삼', '사', '오', '육', '칠', '팔', '구'];
+    var u = ['', '십', '백', '천'];
+    var s = String(n), out = '';
+    for (var i = 0; i < s.length; i++) {
+      var digit = Number(s.charAt(i));
+      var pos = s.length - 1 - i;
+      if (digit) out += (digit === 1 && pos > 0 ? '' : d[digit]) + u[pos];
+    }
+    return out;
+  }
+
+  // '512' → ['오일이', '오일영', '오백십이']  ('701' → ['칠공일', '칠공일'…, '칠백일'])
+  function numReadings(digits) {
+    if (/^0+$/.test(digits)) return [];
+    var byDigit = '', byDigitY = '';
+    for (var i = 0; i < digits.length; i++) {
+      var c = digits.charAt(i);
+      byDigit += KR_DIGIT[Number(c)];
+      byDigitY += c === '0' ? '영' : KR_DIGIT[Number(c)];
+    }
+    var out = [byDigit];
+    if (byDigitY !== byDigit) out.push(byDigitY);
+    if (digits.length > 1) {
+      var full = sinoKorean(Number(digits));
+      if (full) out.push(full);
+    }
+    return uniq(out);
+  }
+
+  // 문자열 안의 숫자 덩어리를 한글 읽기로 바꾼 변형들 (최대 24개)
+  function expandNumbers(str) {
+    var re = /\d+/g, m, parts = [], cursor = 0;
+    while ((m = re.exec(str)) !== null) {
+      parts.push({start: m.index, end: m.index + m[0].length, digits: m[0]});
+      if (parts.length > 4) break;
+    }
+    if (!parts.length) return [];
+    var results = [''];
+    parts.forEach(function (part) {
+      var literal = str.slice(cursor, part.start);
+      var readings = numReadings(part.digits);
+      var next = [];
+      results.forEach(function (prefix) {
+        next.push(prefix + literal + part.digits);
+        readings.forEach(function (r) { next.push(prefix + literal + r); });
+      });
+      results = next;
+      cursor = part.end;
+    });
+    var tail = str.slice(cursor);
+    return uniq(results.map(function (x) { return x + tail; }))
+      .filter(function (x) { return x !== str; })
+      .slice(0, 24);
+  }
+
+  // 검색어 토큰의 가능한 표기들 (팔포켓 → 8포켓, 십이컬러 → 12컬러, 원플러스원 → 1+1)
+  function tokenVariants(t) {
+    var out = [t];
+    var byDigit = '';
+    for (var i = 0; i < t.length; i++) {
+      var ch = t.charAt(i);
+      byDigit += (KR_DIGIT_MAP[ch] !== undefined) ? KR_DIGIT_MAP[ch] : ch;
+    }
+    if (byDigit !== t) out.push(byDigit);
+    KR_WORD_MAP.forEach(function (pair) {
+      if (t.indexOf(pair[0]) !== -1) out.push(t.split(pair[0]).join(pair[1]));
+    });
+    expandNumbers(t).forEach(function (v) { out.push(v); });
+    return uniq(out);
+  }
+
+  // '3' · '3번' · '#3' · '삼번' · '03' → '3'
+  function parseNumberQuery(raw) {
+    var s = norm(raw).replace(/[#\s]/g, '');
+    if (!s) return null;
+    if (/^\d+$/.test(s)) return String(Number(s));
+    if (/번$/.test(s)) {
+      var core = s.slice(0, -1);
+      if (/^\d+$/.test(core)) return String(Number(core));
+      var kn = krNumeral(core);
+      if (kn) return String(kn);
+    }
+    return null;
+  }
+
+  // 한글 수사 → 수 (삼 → 3, 십이 → 12, 이십오 → 25)
+  function krNumeral(s) {
+    var dm = {'일': 1, '이': 2, '삼': 3, '사': 4, '오': 5, '육': 6, '칠': 7, '팔': 8, '구': 9};
+    var um = {'십': 10, '백': 100, '천': 1000};
+    var total = 0, cur = 0, ok = false;
+    for (var i = 0; i < s.length; i++) {
+      var ch = s.charAt(i);
+      if (dm[ch]) { cur = dm[ch]; ok = true; }
+      else if (um[ch]) { total += (cur || 1) * um[ch]; cur = 0; ok = true; }
+      else return null;
+    }
+    return ok ? total + cur : null;
+  }
+
+  function tokenHit(el, t) {
+    var vs = tokenVariants(t);
+    for (var i = 0; i < vs.length; i++) {
+      var v = vs[i];
+      if (/^\d+$/.test(v) && el._no === v) return true;
+      for (var j = 0; j < el._hays.length; j++) {
+        if (el._hays[j].indexOf(v) !== -1) return true;
+      }
+    }
+    return false;
   }
   function linkAttrs(p) {
     return ' href="' + esc(p.link || '#') + '" target="_blank" rel="noopener noreferrer sponsored"';
@@ -483,7 +628,8 @@
       : '<span class="tprice pending">쿠팡에서 확인</span>';
     return '<a class="tile"' + linkAttrs(p) +
       ' aria-label="' + esc(p.no + '번 ' + p.name + ' 쿠팡에서 보기') + '">' +
-      '<span class="thumb"><span class="ph" aria-hidden="true">' + num + '</span>' + img + '</span>' +
+      '<span class="thumb"><span class="ph" aria-hidden="true">' + num + '</span>' + img +
+      '<span class="tbadge" aria-hidden="true">' + esc(p.no) + '</span></span>' +
       '<span class="tname">' + esc(p.name) + '</span>' + price + '</a>';
   }
 
@@ -598,8 +744,13 @@
           '쿠팡에서 확인하기 <span class="arr" aria-hidden="true">↗</span></span>' +
       '</div>';
 
-    el._hay = norm([p.name, p.detail, p.meta, (p.keywords || []).join(' '), CAT_LABEL[p.cat] || ''].join(' '));
     el._no = String(p.no);
+    var hay = norm([p.name, p.detail, p.meta, (p.keywords || []).join(' '), CAT_LABEL[p.cat] || ''].join('|'));
+    var hays = [hay].concat(expandNumbers(hay));
+    var plus = hay.replace(/1\+1/g, '원플러스원');
+    if (plus !== hay) hays.push(plus);
+    el._hay = hay;
+    el._hays = uniq(hays);
     return el;
   }
 
@@ -614,7 +765,7 @@
   }
 
   function emptyShop() {
-    searchbar.hidden = true;
+    searchwrap.hidden = true;
     countEl.textContent = '';
     prodEmpty.hidden = false;
     noResult.hidden = true;
@@ -626,40 +777,46 @@
       return;
     }
     prodEmpty.hidden = true;
-    searchbar.hidden = false;
+    searchwrap.hidden = false;
 
     var raw = input.value.trim();
-    // "30", "30번", "#30" 모두 같은 번호로 인식
-    var q = norm(raw).replace(/[#번]/g, '');
-    var isNum = /^\d+$/.test(q);
+    // "30", "30번", "#30", "삼십번" 모두 같은 번호로 인식
+    var numQ = parseNumberQuery(raw);
     var tokens = norm(raw).replace(/[#번]/g, ' ').split(/\s+/).filter(Boolean);
+    var hasQuery = !!numQ || tokens.length > 0;
     var shown = 0;
     var firstMatch = null;
 
     cardEls.forEach(function (el) {
       var ok;
-      if (!raw) ok = true;
-      else if (isNum) ok = el._no === q;
-      else ok = tokens.every(function (t) { return el._hay.indexOf(t) !== -1 || el._no === t; });
+      if (!hasQuery) ok = true;
+      else if (numQ) ok = el._no === numQ;
+      else ok = tokens.every(function (t) { return tokenHit(el, t); });
       el.hidden = !ok;
       if (ok) {
         shown++;
-        if (isNum && !firstMatch) firstMatch = el;
+        if (numQ && !firstMatch) firstMatch = el;
       }
     });
 
-    countEl.innerHTML = shown
-      ? (raw ? '<b>' + shown + '</b>개 상품' : '전체 <b>' + shown + '</b>개 상품')
-      : '';
+    if (!shown) {
+      countEl.textContent = '';
+    } else if (!hasQuery) {
+      countEl.innerHTML = '전체 <b>' + shown + '</b>개 상품';
+    } else if (searchOrigin) {
+      countEl.innerHTML = '‘' + esc(raw) + '’ 검색 결과 <b>' + shown + '</b>개';
+    } else {
+      countEl.innerHTML = '<b>' + shown + '</b>개 상품';
+    }
 
     noResult.hidden = shown !== 0;
     if (!shown) {
-      noResultTitle.textContent = isNum
-        ? raw.replace(/\s/g, '') + ' 상품이 아직 없어요.'
+      noResultTitle.textContent = numQ
+        ? numQ + '번 상품이 아직 없어요.'
         : '“' + raw + '”로 찾은 상품이 없어요.';
-      countEl.textContent = '';
     }
     clearBtn.classList.toggle('show', !!input.value);
+    resetBtn.textContent = searchOrigin ? '컬렉션으로 돌아가기' : '전체 상품 보기';
 
     if (scrollTo && firstMatch) {
       firstMatch.scrollIntoView({behavior: 'smooth', block: 'center'});
@@ -667,6 +824,48 @@
       void firstMatch.offsetWidth;
       firstMatch.classList.add('flash');
     }
+  }
+
+  /* ── 검색 모드 ──
+     '컬렉션'에서 검색어를 치면 상품 카드로 결과를 보여주고,
+     검색어를 지우면 보던 컬렉션 화면(스크롤 위치까지)으로 돌아온다. */
+  var searchOrigin = null;
+  var originScrollY = 0;
+
+  function beginSearch() {
+    if (searchOrigin) return;
+    searchOrigin = activeTab;
+    originScrollY = window.scrollY;
+    switchTab('products', {keepHash: true, noScroll: true});
+  }
+
+  function clearQuery() {
+    input.value = '';
+    clearBtn.classList.remove('show');
+  }
+
+  function endSearch() {
+    if (!searchOrigin) return;
+    var back = searchOrigin;
+    var y = originScrollY;
+    searchOrigin = null;
+    clearQuery();
+    applyFilter(false);
+    switchTab(back, {keepHash: true, noScroll: true});
+    // 탭을 그린 뒤에 스크롤을 돌려놓아야 컬렉션 높이만큼 복원된다
+    requestAnimationFrame(function () {
+      window.scrollTo({top: y, behavior: 'auto'});
+    });
+  }
+
+  function onQueryChange() {
+    if (!input.value.trim()) {
+      if (searchOrigin) { endSearch(); return; }
+      applyFilter(false);
+      return;
+    }
+    if (activeTab === 'collections') beginSearch();
+    applyFilter(false);
   }
 
   /* ── 탭 전환 ── */
@@ -684,13 +883,14 @@
       try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
     }
     if (prod && !products.length) emptyShop();
-    window.scrollTo({top: 0, behavior: 'auto'});
+    if (!opts.noScroll) window.scrollTo({top: 0, behavior: 'auto'});
   }
 
   /* ── 딥링크 /#3, /#p3 ── */
   function applyHash() {
     var m = (location.hash || '').match(/^#p?(\d+)$/);
     if (!m) return false;
+    searchOrigin = null;
     switchTab('products', {keepHash: true});
     input.value = m[1];
     applyFilter(false);
@@ -708,23 +908,35 @@
   var timer;
   input.addEventListener('input', function () {
     clearTimeout(timer);
-    timer = setTimeout(function () { applyFilter(false); }, 60);
+    timer = setTimeout(onQueryChange, 60);
   });
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter') { e.preventDefault(); applyFilter(true); input.blur(); }
   });
   clearBtn.addEventListener('click', function () {
-    input.value = '';
+    if (searchOrigin) { endSearch(); input.focus(); return; }
+    clearQuery();
     applyFilter(false);
     input.focus();
   });
-  document.getElementById('reset').addEventListener('click', function () {
-    input.value = '';
+  resetBtn.addEventListener('click', function () {
+    if (searchOrigin) { endSearch(); return; }
+    clearQuery();
     applyFilter(false);
   });
 
-  tabColl.addEventListener('click', function () { switchTab('collections'); });
-  tabProd.addEventListener('click', function () { switchTab('products'); });
+  tabColl.addEventListener('click', function () {
+    var hadQuery = !!input.value || !!searchOrigin;
+    clearQuery();
+    searchOrigin = null;
+    if (hadQuery) applyFilter(false);
+    switchTab('collections');
+  });
+  tabProd.addEventListener('click', function () {
+    searchOrigin = null;
+    switchTab('products');
+    if (input.value) applyFilter(false);
+  });
   [tabColl, tabProd].forEach(function (tab) {
     tab.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
@@ -772,7 +984,7 @@
         '<div class="empty-card"><span class="eico" aria-hidden="true">🛍️</span>' +
         '<p class="etitle">상품 목록을 불러오지 못했어요.</p>' +
         '<p class="edesc">잠시 후 새로고침해 주세요.</p></div>';
-      searchbar.hidden = true;
+      searchwrap.hidden = true;
       countEl.textContent = '';
       prodEmpty.hidden = true;
       noResult.hidden = true;
