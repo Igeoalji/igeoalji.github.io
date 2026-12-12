@@ -140,12 +140,33 @@
   .ctitle{
     margin:2px 0 14px;font-size:21px;font-weight:800;letter-spacing:-.7px;line-height:1.3;
   }
+  /* 기본(접힌) 상태: 한 줄 가로 스와이프 — 3개가 딱 보이고, 당기면 다음 상품이 하나씩 나온다 */
   .cgrid{
-    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px;
+    --cgap:8px;
+    display:flex;
+    gap:var(--cgap);
+    overflow-x:auto;
+    overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+    scroll-snap-type:x mandatory;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+  }
+  .cgrid::-webkit-scrollbar{display:none}
+  .cgrid .tile{
+    flex:0 0 calc((100% - (var(--cgap) * 2)) / 3);
+    scroll-snap-align:start;
+  }
+  /* 펼친 상태: 기존처럼 전체 상품 3열 그리드 */
+  .ccard.open .cgrid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px 8px;
+    overflow:visible;
+    scroll-snap-type:none;
   }
   .tile{display:flex;flex-direction:column;min-width:0;border-radius:10px;-webkit-tap-highlight-color:transparent}
-  .tile.extra{display:none}
-  .ccard.open .tile.extra{display:flex}
   .thumb{
     position:relative;display:block;width:100%;aspect-ratio:1/1;
     border-radius:10px;overflow:hidden;background:#f4f4f5;
@@ -452,7 +473,7 @@
   }
 
   /* ── 컬렉션 탭 ── */
-  function tileHTML(p, extra) {
+  function tileHTML(p) {
     var num = '#' + p.no;
     var img = p.image
       ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">'
@@ -460,7 +481,7 @@
     var price = p.price
       ? '<span class="tprice">' + won(p.price) + '</span>'
       : '<span class="tprice pending">쿠팡에서 확인</span>';
-    return '<a class="tile' + (extra ? ' extra' : '') + '"' + linkAttrs(p) +
+    return '<a class="tile"' + linkAttrs(p) +
       ' aria-label="' + esc(p.no + '번 ' + p.name + ' 쿠팡에서 보기') + '">' +
       '<span class="thumb"><span class="ph" aria-hidden="true">' + num + '</span>' + img + '</span>' +
       '<span class="tname">' + esc(p.name) + '</span>' + price + '</a>';
@@ -471,24 +492,30 @@
     card.className = 'ccard';
     var items = group.items;
     var hasMore = items.length > PER_ROW;
-    var tiles = items.map(function (p, i) { return tileHTML(p, i >= PER_ROW); }).join('');
+    // 모든 상품을 한 줄 트랙에 넣는다(접힌 상태에서는 3개씩 보이고 가로로 당겨서 본다).
+    var tiles = items.map(function (p) { return tileHTML(p); }).join('');
     card.innerHTML =
       '<p class="ccount">컬렉션 상품 ' + items.length + '개</p>' +
       '<h2 class="ctitle">' + esc(group.label) + '</h2>' +
-      '<div class="cgrid">' + tiles + '</div>' +
+      '<div class="cgrid" tabindex="0" role="group" aria-label="' + esc(group.label) + ' 상품 ' + items.length + '개, 좌우로 넘겨 보기">' + tiles + '</div>' +
       (hasMore
         ? '<button class="more" type="button" aria-expanded="false">' +
           '<span class="mlabel">상품 펼쳐보기</span><span class="chev" aria-hidden="true">∨</span></button>'
         : '');
     if (hasMore) {
       var btn = card.querySelector('.more');
+      var track = card.querySelector('.cgrid');
       btn.addEventListener('click', function () {
         var open = card.classList.toggle('open');
         btn.setAttribute('aria-expanded', String(open));
         btn.querySelector('.mlabel').textContent = open ? '접기' : '상품 펼쳐보기';
         btn.querySelector('.chev').textContent = open ? '∧' : '∨';
-        if (!open && card.getBoundingClientRect().top < 64) {
-          card.scrollIntoView({block: 'start'});
+        if (!open) {
+          // 접으면 다시 첫 3개부터 보이는 스와이프 1줄 상태로
+          track.scrollLeft = 0;
+          if (card.getBoundingClientRect().top < 64) {
+            card.scrollIntoView({block: 'start'});
+          }
         }
       });
     }
