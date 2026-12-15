@@ -625,5 +625,73 @@
       "알타리김치",
       "김치"
     ]
+  },
+  {
+    "no": 36,
+    "name": "쉬슬러 울트라 액티브 캡슐세제 100개입",
+    "detail": "리뷰 11,480 · 로켓배송",
+    "meta": "60% 할인",
+    "price": 10100,
+    "listPrice": 25000,
+    "cat": "living",
+    "checked": "2026-12-16",
+    "link": "https://link.coupang.com/a/jvZkA8tB4C",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/255016734160184-c4489941-00d0-4e7c-a42f-a23886235b54.png",
+    "keywords": [
+      "쉬슬러",
+      "캡슐세제",
+      "백개입"
+    ]
+  },
+  {
+    "no": 37,
+    "name": "차이슨 AI 타워 무선청소기",
+    "detail": "리뷰 3,606 · 로켓배송",
+    "meta": "32% 할인",
+    "price": 130100,
+    "listPrice": 191900,
+    "cat": "digital",
+    "checked": "2026-12-16",
+    "link": "https://link.coupang.com/a/jvZolT6C1A",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5093/c280ae25ce72ae0d792766fff0647a35cef69487e9f8f649513e89c88dd7.jpg",
+    "keywords": [
+      "차이슨",
+      "무선청소기",
+      "스마트타워"
+    ]
+  },
+  {
+    "no": 38,
+    "name": "조아트 크리스마스 트리 볼륨빵빵 세트",
+    "detail": "리뷰 522 · 와우쿠폰가",
+    "meta": "74% 할인",
+    "price": 24920,
+    "listPrice": 99000,
+    "cat": "christmas",
+    "checked": "2026-12-16",
+    "link": "https://link.coupang.com/a/jvZmknyr3A",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ejpkpzd8/8f9423b17ae6438795496dcfe6e6d446.jpg",
+    "keywords": [
+      "조아트",
+      "볼륨빵빵",
+      "크리스마스트리"
+    ]
+  },
+  {
+    "no": 39,
+    "name": "이니스프리 그린티 수분 크림 50ml 2개",
+    "detail": "리뷰 12,271 · 와우할인가",
+    "meta": "63% 할인",
+    "price": 17690,
+    "listPrice": 48000,
+    "cat": "beauty",
+    "checked": "2026-12-16",
+    "link": "https://link.coupang.com/a/jvZngLZcYK",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/09/11/3/679f5221-4c9f-4967-928e-9dcff3fb9523.jpg",
+    "keywords": [
+      "이니스프리",
+      "그린티크림",
+      "수분크림"
+    ]
   }
 ]
