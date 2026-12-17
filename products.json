@@ -1,765 +1,833 @@
 [
-  {
-    "no": 1,
-    "name": "슈퍼카미트 방수 방한부츠",
-    "detail": "리뷰 17,094 · 평점 4.5",
-    "meta": "40% 할인",
-    "price": 17800,
-    "listPrice": 29900,
-    "cat": "shoes",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVGyfjA16",
-    "image": "images/1.jpg",
-    "keywords": [
-      "방한부츠",
-      "부츠",
-      "겨울신발",
-      "방수"
-    ]
-  },
-  {
-    "no": 2,
-    "name": "베로 가벼운 크로와상 크로스백",
-    "detail": "리뷰 5,843 · 평점 4.5",
-    "meta": "59% 할인",
-    "price": 9700,
-    "listPrice": 23900,
-    "cat": "bag",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVHfhJtjo",
-    "image": "images/2.jpg",
-    "keywords": [
-      "크로스백",
-      "가방",
-      "숄더백"
-    ]
-  },
-  {
-    "no": 3,
-    "name": "담앤드솜 8포켓 슬링백 크로스백",
-    "detail": "리뷰 4,015 · 평점 4.5",
-    "meta": "44% 할인",
-    "price": 27900,
-    "listPrice": 50000,
-    "cat": "bag",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVFqGT9Qi",
-    "image": "images/3.jpg",
-    "keywords": [
-      "슬링백",
-      "크로스백",
-      "가방",
-      "보조가방",
-      "팔포켓",
-      "8포켓"
-    ]
-  },
-  {
-    "no": 4,
-    "name": "유세븐 남성용 방한 패딩 부츠 DM701",
-    "detail": "리뷰 3,592 · 평점 4.5",
-    "meta": "47% 할인",
-    "price": 26350,
-    "listPrice": 49900,
-    "cat": "shoes",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVIbDoQvc",
-    "image": "images/4.jpg",
-    "keywords": [
-      "부츠",
-      "방한화",
-      "패딩부츠",
-      "겨울신발"
-    ]
-  },
-  {
-    "no": 5,
-    "name": "담앤드솜 2세대 심플 힙색 크로스백",
-    "detail": "리뷰 2,926 · 평점 5.0",
-    "meta": "52% 할인",
-    "price": 23900,
-    "listPrice": 50000,
-    "cat": "bag",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVIWbV1NI",
-    "image": "images/5.jpg",
-    "keywords": [
-      "힙색",
-      "크로스백",
-      "가방",
-      "이세대"
-    ]
-  },
-  {
-    "no": 6,
-    "name": "수스다 베이직 파시미나 소프트 머플러",
-    "detail": "리뷰 2,864 · 평점 4.5",
-    "meta": "65% 할인",
-    "price": 5900,
-    "listPrice": 16900,
-    "cat": "scarf",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVJM6qb3k",
-    "image": "images/6.jpg",
-    "keywords": [
-      "머플러",
-      "목도리",
-      "파시미나"
-    ]
-  },
-  {
-    "no": 7,
-    "name": "페이퍼플레인키즈 아동용 스트링 패딩 부츠",
-    "detail": "리뷰 2,828 · 평점 5.0",
-    "meta": "27% 할인",
-    "price": 29660,
-    "listPrice": 40900,
-    "cat": "shoes",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVK0wh99E",
-    "image": "images/7.jpg",
-    "keywords": [
-      "아동부츠",
-      "키즈",
-      "패딩부츠",
-      "방한화"
-    ]
-  },
-  {
-    "no": 8,
-    "name": "SNRD 여성용 겨울 패딩 방한화 SN512",
-    "detail": "리뷰 2,552 · 평점 4.5",
-    "meta": "67% 할인",
-    "price": 27900,
-    "listPrice": 84900,
-    "cat": "shoes",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVLqcwk0q",
-    "image": "images/8.jpg",
-    "keywords": [
-      "방한화",
-      "패딩부츠",
-      "여성부츠",
-      "겨울신발"
-    ]
-  },
-  {
-    "no": 9,
-    "name": "홀릭커스 미니 힙색 크로스백 슬링백",
-    "detail": "리뷰 2,527 · 평점 4.5",
-    "meta": "45% 할인",
-    "price": 8100,
-    "listPrice": 14900,
-    "cat": "bag",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVLPuwvwO",
-    "image": "images/9.jpg",
-    "keywords": [
-      "힙색",
-      "슬링백",
-      "크로스백",
-      "가방"
-    ]
-  },
-  {
-    "no": 10,
-    "name": "유스몰 옥스포드 남성 메신저백 크로스백",
-    "detail": "리뷰 2,379 · 평점 4.5",
-    "meta": "33% 할인",
-    "price": 15400,
-    "listPrice": 23000,
-    "cat": "bag",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVNn2UR40",
-    "image": "images/10.jpg",
-    "keywords": [
-      "메신저백",
-      "크로스백",
-      "가방",
-      "남성가방"
-    ]
-  },
-  {
-    "no": 11,
-    "name": "블루씨티 보들 체크 캐시 겨울 목도리 롱 머플러",
-    "detail": "리뷰 2,360 · 평점 4.5",
-    "meta": "18% 할인",
-    "price": 9950,
-    "listPrice": 12250,
-    "cat": "scarf",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVOCBdB1M",
-    "image": "images/11.jpg",
-    "keywords": [
-      "목도리",
-      "머플러",
-      "체크목도리"
-    ]
-  },
-  {
-    "no": 12,
-    "name": "[당일출고] 1+1 남자폴라티 반목폴라 반폴라티 니트",
-    "detail": "리뷰 2,009 · 평점 4.5",
-    "meta": "12% 할인",
-    "price": 26800,
-    "listPrice": 30800,
-    "cat": "knit",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVPgQlx3k",
-    "image": "images/12.jpg",
-    "keywords": [
-      "폴라티",
-      "반목폴라",
-      "니트",
-      "1+1",
-      "원플러스원"
-    ]
-  },
-  {
-    "no": 13,
-    "name": "트윌로우 목도리 남자 여자 커플 머플러 선물포장",
-    "detail": "리뷰 1,756 · 평점 4.5",
-    "meta": "60% 할인",
-    "price": 19800,
-    "listPrice": 49800,
-    "cat": "scarf",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVPZba1F6",
-    "image": "images/13.jpg",
-    "keywords": [
-      "목도리",
-      "머플러",
-      "커플",
-      "선물"
-    ]
-  },
-  {
-    "no": 14,
-    "name": "살림대표 포근한 니트 목도리 12컬러",
-    "detail": "리뷰 1,729 · 평점 4.5",
-    "meta": "54% 할인",
-    "price": 9080,
-    "listPrice": 19800,
-    "cat": "scarf",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVQMbbUaa",
-    "image": "images/14.jpg",
-    "keywords": [
-      "니트목도리",
-      "목도리",
-      "머플러",
-      "십이컬러"
-    ]
-  },
-  {
-    "no": 15,
-    "name": "겨울 따뜻한 양털 하이넥 패딩 기능성 방수 방풍 숏 잠바",
-    "detail": "리뷰 1,592 · 평점 4.5",
-    "meta": "20% 할인",
-    "price": 23990,
-    "listPrice": 29990,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVRH3WrFQ",
-    "image": "images/15.jpg",
-    "keywords": [
-      "패딩",
-      "숏패딩",
-      "잠바",
-      "방수"
-    ]
-  },
-  {
-    "no": 16,
-    "name": "레드에셋 여성 겨울 목도리 체크 머플러",
-    "detail": "리뷰 1,578 · 평점 5.0",
-    "meta": "80% 할인",
-    "price": 7900,
-    "listPrice": 40000,
-    "cat": "scarf",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVSoj9nMW",
-    "image": "images/16.jpg",
-    "keywords": [
-      "목도리",
-      "머플러",
-      "체크목도리",
-      "여성"
-    ]
-  },
-  {
-    "no": 17,
-    "name": "룩플레인 도톰하고 부드러운 배색 오버핏 라운드 니트",
-    "detail": "리뷰 1,454 · 평점 4.5",
-    "meta": "31% 할인",
-    "price": 33800,
-    "listPrice": 49000,
-    "cat": "knit",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVSZuvhi8",
-    "image": "images/17.jpg",
-    "keywords": [
-      "니트",
-      "라운드니트",
-      "오버핏"
-    ]
-  },
-  {
-    "no": 18,
-    "name": "디아핏 남녀공용 방수 패딩 방한부츠",
-    "detail": "리뷰 1,289 · 평점 5.0",
-    "meta": "37% 할인",
-    "price": 16900,
-    "listPrice": 26900,
-    "cat": "shoes",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVTAmClki",
-    "image": "images/18.jpg",
-    "keywords": [
-      "방한부츠",
-      "부츠",
-      "방수",
-      "남녀공용"
-    ]
-  },
-  {
-    "no": 19,
-    "name": "뜨왈 빅사이즈 긴팔 감성 원피스 파자마 홈웨어",
-    "detail": "리뷰 1,266 · 평점 5.0",
-    "meta": "64% 할인",
-    "price": 17900,
-    "listPrice": 49900,
-    "cat": "homewear",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVUoI2bIq",
-    "image": "images/19.jpg",
-    "keywords": [
-      "홈웨어",
-      "파자마",
-      "원피스",
-      "빅사이즈"
-    ]
-  },
-  {
-    "no": 20,
-    "name": "Modern Fashion 여성 기모 방한화 패딩 앵클 부츠",
-    "detail": "리뷰 1,101 · 평점 4.5",
-    "meta": "39% 할인",
-    "price": 20020,
-    "listPrice": 32980,
-    "cat": "shoes",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVVmWNu6C",
-    "image": "images/20.jpg",
-    "keywords": [
-      "방한화",
-      "앵클부츠",
-      "패딩부츠",
-      "기모"
-    ]
-  },
-  {
-    "no": 21,
-    "name": "남자 방수 기모 패딩 점퍼 겨울 자켓 남성 잠바 탈부착 후드",
-    "detail": "리뷰 910 · 평점 4.0",
-    "meta": "27% 할인",
-    "price": 28900,
-    "listPrice": 39900,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVVNyVQuy",
-    "image": "images/21.jpg",
-    "keywords": [
-      "패딩점퍼",
-      "자켓",
-      "잠바",
-      "후드"
-    ]
-  },
-  {
-    "no": 22,
-    "name": "룩플레인 부드러운 루즈핏 헨리넥 반폴라 니트",
-    "detail": "리뷰 876 · 평점 4.5",
-    "meta": "31% 할인",
-    "price": 33800,
-    "listPrice": 49000,
-    "cat": "knit",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVWc6afLw",
-    "image": "images/22.jpg",
-    "keywords": [
-      "니트",
-      "헨리넥",
-      "반폴라"
-    ]
-  },
-  {
-    "no": 23,
-    "name": "NUNUHANA 남성 페이크 투피스 후드 쇼트 패딩 점퍼",
-    "detail": "리뷰 875 · 평점 4.5",
-    "meta": "40% 할인",
-    "price": 29800,
-    "listPrice": 49800,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVW3PY2cm",
-    "image": "images/23.jpg",
-    "keywords": [
-      "숏패딩",
-      "패딩점퍼",
-      "후드",
-      "2피스"
-    ]
-  },
-  {
-    "no": 24,
-    "name": "데일리앤 팔레트 여성 여리 가오리핏 보트넥 입술넥 니트",
-    "detail": "리뷰 776 · 평점 5.0",
-    "meta": "20% 할인",
-    "price": 20460,
-    "listPrice": 25600,
-    "cat": "knit",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVXF7xw04",
-    "image": "images/24.jpg",
-    "keywords": [
-      "니트",
-      "보트넥",
-      "여성니트"
-    ]
-  },
-  {
-    "no": 25,
-    "name": "모던스튜디오 여성용 브이넥 루즈핏 니트 빅사이즈",
-    "detail": "리뷰 773 · 평점 4.5",
-    "meta": "16% 할인",
-    "price": 28900,
-    "listPrice": 34800,
-    "cat": "knit",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVYoa3tHU",
-    "image": "images/25.jpg",
-    "keywords": [
-      "니트",
-      "브이넥",
-      "빅사이즈",
-      "루즈핏"
-    ]
-  },
-  {
-    "no": 26,
-    "name": "겨울 남성 패딩 오버핏 아우터 숏패딩 데일리",
-    "detail": "리뷰 616 · 평점 4.5",
-    "meta": "26% 할인",
-    "price": 16880,
-    "listPrice": 22880,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVY5Tbpm0",
-    "image": "images/26.jpg",
-    "keywords": [
-      "숏패딩",
-      "패딩",
-      "아우터",
-      "오버핏"
-    ]
-  },
-  {
-    "no": 27,
-    "name": "남성 패딩 베이직 빵빵한 보온 방풍 스탠드칼라 겨울 아우터",
-    "detail": "리뷰 562 · 평점 4.5",
-    "meta": "43% 할인",
-    "price": 16990,
-    "listPrice": 29990,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joVZJHQNB6",
-    "image": "images/27.jpg",
-    "keywords": [
-      "패딩",
-      "스탠드칼라",
-      "방풍",
-      "아우터"
-    ]
-  },
-  {
-    "no": 28,
-    "name": "보보니 남성용 겨울 방한 패딩 작업복",
-    "detail": "리뷰 524 · 평점 4.5",
-    "meta": "27% 할인",
-    "price": 29830,
-    "listPrice": 40930,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joV0m3Bma4",
-    "image": "images/28.jpg",
-    "keywords": [
-      "패딩",
-      "작업복",
-      "방한복"
-    ]
-  },
-  {
-    "no": 29,
-    "name": "룩플레인 국내생산 세련된 맨투맨 니트 카라 티셔츠",
-    "detail": "리뷰 408 · 평점 4.5",
-    "meta": "48% 할인",
-    "price": 23500,
-    "listPrice": 46000,
-    "cat": "knit",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joV0YJH4F2",
-    "image": "images/29.jpg",
-    "keywords": [
-      "맨투맨",
-      "니트",
-      "카라티"
-    ]
-  },
-  {
-    "no": 30,
-    "name": "스파오 남녀공용 베이직 푸퍼",
-    "detail": "리뷰 146 · 평점 5.0",
-    "meta": "35% 할인",
-    "price": 45130,
-    "listPrice": 69900,
-    "cat": "outer",
-    "checked": "2026-12-12",
-    "link": "https://link.coupang.com/a/joV1DcmEFM",
-    "image": "images/30.jpg",
-    "keywords": [
-      "푸퍼",
-      "패딩",
-      "스파오",
-      "남녀공용"
-    ]
-  },
-  {
-    "no": 31,
-    "name": "셰프초이스 칼집 돼지왕구이 1kg",
-    "detail": "리뷰 129,696 · 로켓프레시",
-    "meta": "33% 할인",
-    "price": 13940,
-    "listPrice": 20990,
-    "cat": "food",
-    "checked": "2026-12-14",
-    "link": "https://link.coupang.com/a/jtASzFk24y",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/241236724646443-d7e81f4a-234e-47dc-8765-e7cd557eb148.JPG",
-    "keywords": [
-      "돼지왕구이",
-      "칼집돼지",
-      "양념고기",
-      "셰프초이스",
-      "돼지고기"
-    ]
-  },
-  {
-    "no": 32,
-    "name": "은하수산 노르웨이 숙성한 연어회 200g",
-    "detail": "리뷰 34,466 · 로켓프레시",
-    "meta": "41% 할인",
-    "price": 14500,
-    "listPrice": 24900,
-    "cat": "food",
-    "checked": "2026-12-14",
-    "link": "https://link.coupang.com/a/jtCFeVzzMa",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37286947080818-e6efa0bf-bf5c-4802-88eb-f5364ad96049.jpg",
-    "keywords": [
-      "연어회",
-      "숙성연어",
-      "노르웨이연어",
-      "은하수산",
-      "연어"
-    ]
-  },
-  {
-    "no": 33,
-    "name": "셰프초이스 춘천식닭갈비 (냉장) 1kg",
-    "detail": "리뷰 165,763 · 로켓프레시",
-    "meta": "30% 할인",
-    "price": 12490,
-    "listPrice": 17990,
-    "cat": "food",
-    "checked": "2026-12-15",
-    "link": "https://link.coupang.com/a/juiArgvrWe",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/432581768170101-657aa282-9f1e-4ce8-af55-e3e08402b3d8.png",
-    "keywords": [
-      "닭갈비",
-      "춘천닭갈비",
-      "셰프초이스",
-      "닭요리"
-    ]
-  },
-  {
-    "no": 34,
-    "name": "풀무원 새콤달콤 국산콩 유부초밥 330g",
-    "detail": "리뷰 53,574 · 로켓프레시",
-    "meta": "31% 할인",
-    "price": 5480,
-    "listPrice": 7980,
-    "cat": "food",
-    "checked": "2026-12-15",
-    "link": "https://link.coupang.com/a/juMoPrj5mm",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1565248345646481-1ebf6135-5191-46ef-b781-785b9f75c6f7.jpg",
-    "keywords": [
-      "유부초밥",
-      "풀무원",
-      "국산콩",
-      "도시락"
-    ]
-  },
-  {
-    "no": 35,
-    "name": "비비고 총각김치 1.5kg",
-    "detail": "리뷰 49,617 · 로켓프레시",
-    "meta": "21% 할인",
-    "price": 17800,
-    "listPrice": 22500,
-    "cat": "food",
-    "checked": "2026-12-15",
-    "link": "https://link.coupang.com/a/jvftXPA8aW",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/996e/38e0bff7bb7b3eb34ecf1d2b53e02f29aca2042f075151ad0758312c28d6.jpg",
-    "keywords": [
-      "총각김치",
-      "비비고",
-      "알타리김치",
-      "김치"
-    ]
-  },
-  {
-    "no": 36,
-    "name": "쉬슬러 울트라 액티브 캡슐세제 100개입",
-    "detail": "리뷰 11,480 · 로켓배송",
-    "meta": "70% 할인",
-    "price": 7470,
-    "listPrice": 25000,
-    "cat": "living",
-    "checked": "2026-12-16",
-    "link": "https://link.coupang.com/a/jvZkA8tB4C",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/255016734160184-c4489941-00d0-4e7c-a42f-a23886235b54.png",
-    "keywords": [
-      "쉬슬러",
-      "캡슐세제",
-      "백개입"
-    ]
-  },
-  {
-    "no": 37,
-    "name": "아이리버 게이밍 헤드셋 EQwear-G7H",
-    "detail": "리뷰 6,150 · 로켓배송",
-    "meta": "33% 할인",
-    "price": 17890,
-    "listPrice": 26800,
-    "cat": "digital",
-    "checked": "2026-12-16",
-    "link": "https://link.coupang.com/a/jv1wyK8es0",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/8c58/240b3dfeba4fa89a59c7afbe048aed36c8056d2eeb961d638da87c294519.jpg",
-    "keywords": [
-      "아이리버",
-      "게이밍헤드셋",
-      "이큐웨어"
-    ]
-  },
-  {
-    "no": 38,
-    "name": "레시앙뜨 크리미 단모 사계절 러그",
-    "detail": "리뷰 5,960 · 로켓배송",
-    "meta": "64% 할인",
-    "price": 12400,
-    "listPrice": 35000,
-    "cat": "living",
-    "checked": "2026-12-16",
-    "link": "https://link.coupang.com/a/jv1xADmfsG",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4778784784126249-af4b1241-f979-462e-a2a5-0454cc57b7d1.jpg",
-    "keywords": [
-      "레시앙뜨",
-      "단모러그",
-      "사계절러그"
-    ]
-  },
-  {
-    "no": 39,
-    "name": "AHC 리뉴에이지 토탈 4종 세트",
-    "detail": "리뷰 12,835 · 로켓배송",
-    "meta": "79% 할인",
-    "price": 33400,
-    "listPrice": 160000,
-    "cat": "beauty",
-    "checked": "2026-12-16",
-    "link": "https://link.coupang.com/a/jv1zmVlFxA",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/55583439479394-f4e69b9c-4d4b-4203-a76d-e8d142a583e0.jpg",
-    "keywords": [
-      "AHC",
-      "리뉴에이지",
-      "아이크림"
-    ]
-  },
-  {
-    "no": 40,
-    "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 액체세제 리필 1.8L 2개",
-    "detail": "리뷰 15,040 · 와우할인",
-    "meta": "68% 할인",
-    "price": 13330,
-    "listPrice": 42400,
-    "cat": "living",
-    "checked": "2026-12-17",
-    "link": "https://link.coupang.com/a/jxAz900f0u",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/189aef0f-57fa-4e77-a011-7153b28a28f4828987507822547713.png",
-    "keywords": [
-      "퍼실",
-      "라벤더젤",
-      "초미세세탁"
-    ]
-  },
-  {
-    "no": 41,
-    "name": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 L",
-    "detail": "리뷰 80,911 · 와우할인",
-    "meta": "73% 할인",
-    "price": 21900,
-    "listPrice": 82300,
-    "cat": "digital",
-    "checked": "2026-12-17",
-    "link": "https://link.coupang.com/a/jxABEyHmwe",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213106184456189-3078eb08-02fd-42a5-b9d2-5d00d03628c8.jpg",
-    "keywords": [
-      "한일의료기",
-      "탄소열선",
-      "전기요"
-    ]
-  },
-  {
-    "no": 42,
-    "name": "락앤락 비스프리 모듈러 직사각 밀폐용기 2개",
-    "detail": "리뷰 15,257 · 와우할인",
-    "meta": "71% 할인",
-    "price": 8170,
-    "listPrice": 28550,
-    "cat": "living",
-    "checked": "2026-12-17",
-    "link": "https://link.coupang.com/a/jxAGhJVOA8",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37453580901071-1e0e3ee2-aa43-4d64-abc4-e1ef3ab88cc6.jpg",
-    "keywords": [
-      "비스프리",
-      "락앤락",
-      "밀폐용기"
-    ]
-  },
-  {
-    "no": 43,
-    "name": "프라임스톤 남자 기모 작업복 바지 겨울 카고 조거팬츠",
-    "detail": "리뷰 1,286 · 와우할인",
-    "meta": "67% 할인",
-    "price": 13270,
-    "listPrice": 40900,
-    "cat": "fashion",
-    "checked": "2026-12-17",
-    "link": "https://link.coupang.com/a/jxAH7GEfuK",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/afbe/0f7560667174a9bf23d4ef72ddaf6bd8f6a575d22c7cdb275b89718bb018.png",
-    "keywords": [
-      "프라임스톤",
-      "카고조거팬츠",
-      "기모바지"
-    ]
-  }
+ {
+  "no": 1,
+  "name": "슈퍼카미트 방수 방한부츠",
+  "detail": "리뷰 17,094 · 평점 4.5",
+  "meta": "40% 할인",
+  "price": 17800,
+  "listPrice": 29900,
+  "cat": "shoes",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVGyfjA16",
+  "image": "images/1.jpg",
+  "keywords": [
+   "방한부츠",
+   "부츠",
+   "겨울신발",
+   "방수"
+  ]
+ },
+ {
+  "no": 2,
+  "name": "베로 가벼운 크로와상 크로스백",
+  "detail": "리뷰 5,843 · 평점 4.5",
+  "meta": "59% 할인",
+  "price": 9700,
+  "listPrice": 23900,
+  "cat": "bag",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVHfhJtjo",
+  "image": "images/2.jpg",
+  "keywords": [
+   "크로스백",
+   "가방",
+   "숄더백"
+  ]
+ },
+ {
+  "no": 3,
+  "name": "담앤드솜 8포켓 슬링백 크로스백",
+  "detail": "리뷰 4,015 · 평점 4.5",
+  "meta": "44% 할인",
+  "price": 27900,
+  "listPrice": 50000,
+  "cat": "bag",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVFqGT9Qi",
+  "image": "images/3.jpg",
+  "keywords": [
+   "슬링백",
+   "크로스백",
+   "가방",
+   "보조가방",
+   "팔포켓",
+   "8포켓"
+  ]
+ },
+ {
+  "no": 4,
+  "name": "유세븐 남성용 방한 패딩 부츠 DM701",
+  "detail": "리뷰 3,592 · 평점 4.5",
+  "meta": "47% 할인",
+  "price": 26350,
+  "listPrice": 49900,
+  "cat": "shoes",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVIbDoQvc",
+  "image": "images/4.jpg",
+  "keywords": [
+   "부츠",
+   "방한화",
+   "패딩부츠",
+   "겨울신발"
+  ]
+ },
+ {
+  "no": 5,
+  "name": "담앤드솜 2세대 심플 힙색 크로스백",
+  "detail": "리뷰 2,926 · 평점 5.0",
+  "meta": "52% 할인",
+  "price": 23900,
+  "listPrice": 50000,
+  "cat": "bag",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVIWbV1NI",
+  "image": "images/5.jpg",
+  "keywords": [
+   "힙색",
+   "크로스백",
+   "가방",
+   "이세대"
+  ]
+ },
+ {
+  "no": 6,
+  "name": "수스다 베이직 파시미나 소프트 머플러",
+  "detail": "리뷰 2,864 · 평점 4.5",
+  "meta": "65% 할인",
+  "price": 5900,
+  "listPrice": 16900,
+  "cat": "scarf",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVJM6qb3k",
+  "image": "images/6.jpg",
+  "keywords": [
+   "머플러",
+   "목도리",
+   "파시미나"
+  ]
+ },
+ {
+  "no": 7,
+  "name": "페이퍼플레인키즈 아동용 스트링 패딩 부츠",
+  "detail": "리뷰 2,828 · 평점 5.0",
+  "meta": "27% 할인",
+  "price": 29660,
+  "listPrice": 40900,
+  "cat": "shoes",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVK0wh99E",
+  "image": "images/7.jpg",
+  "keywords": [
+   "아동부츠",
+   "키즈",
+   "패딩부츠",
+   "방한화"
+  ]
+ },
+ {
+  "no": 8,
+  "name": "SNRD 여성용 겨울 패딩 방한화 SN512",
+  "detail": "리뷰 2,552 · 평점 4.5",
+  "meta": "67% 할인",
+  "price": 27900,
+  "listPrice": 84900,
+  "cat": "shoes",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVLqcwk0q",
+  "image": "images/8.jpg",
+  "keywords": [
+   "방한화",
+   "패딩부츠",
+   "여성부츠",
+   "겨울신발"
+  ]
+ },
+ {
+  "no": 9,
+  "name": "홀릭커스 미니 힙색 크로스백 슬링백",
+  "detail": "리뷰 2,527 · 평점 4.5",
+  "meta": "45% 할인",
+  "price": 8100,
+  "listPrice": 14900,
+  "cat": "bag",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVLPuwvwO",
+  "image": "images/9.jpg",
+  "keywords": [
+   "힙색",
+   "슬링백",
+   "크로스백",
+   "가방"
+  ]
+ },
+ {
+  "no": 10,
+  "name": "유스몰 옥스포드 남성 메신저백 크로스백",
+  "detail": "리뷰 2,379 · 평점 4.5",
+  "meta": "33% 할인",
+  "price": 15400,
+  "listPrice": 23000,
+  "cat": "bag",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVNn2UR40",
+  "image": "images/10.jpg",
+  "keywords": [
+   "메신저백",
+   "크로스백",
+   "가방",
+   "남성가방"
+  ]
+ },
+ {
+  "no": 11,
+  "name": "블루씨티 보들 체크 캐시 겨울 목도리 롱 머플러",
+  "detail": "리뷰 2,360 · 평점 4.5",
+  "meta": "18% 할인",
+  "price": 9950,
+  "listPrice": 12250,
+  "cat": "scarf",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVOCBdB1M",
+  "image": "images/11.jpg",
+  "keywords": [
+   "목도리",
+   "머플러",
+   "체크목도리"
+  ]
+ },
+ {
+  "no": 12,
+  "name": "[당일출고] 1+1 남자폴라티 반목폴라 반폴라티 니트",
+  "detail": "리뷰 2,009 · 평점 4.5",
+  "meta": "12% 할인",
+  "price": 26800,
+  "listPrice": 30800,
+  "cat": "knit",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVPgQlx3k",
+  "image": "images/12.jpg",
+  "keywords": [
+   "폴라티",
+   "반목폴라",
+   "니트",
+   "1+1",
+   "원플러스원"
+  ]
+ },
+ {
+  "no": 13,
+  "name": "트윌로우 목도리 남자 여자 커플 머플러 선물포장",
+  "detail": "리뷰 1,756 · 평점 4.5",
+  "meta": "60% 할인",
+  "price": 19800,
+  "listPrice": 49800,
+  "cat": "scarf",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVPZba1F6",
+  "image": "images/13.jpg",
+  "keywords": [
+   "목도리",
+   "머플러",
+   "커플",
+   "선물"
+  ]
+ },
+ {
+  "no": 14,
+  "name": "살림대표 포근한 니트 목도리 12컬러",
+  "detail": "리뷰 1,729 · 평점 4.5",
+  "meta": "54% 할인",
+  "price": 9080,
+  "listPrice": 19800,
+  "cat": "scarf",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVQMbbUaa",
+  "image": "images/14.jpg",
+  "keywords": [
+   "니트목도리",
+   "목도리",
+   "머플러",
+   "십이컬러"
+  ]
+ },
+ {
+  "no": 15,
+  "name": "겨울 따뜻한 양털 하이넥 패딩 기능성 방수 방풍 숏 잠바",
+  "detail": "리뷰 1,592 · 평점 4.5",
+  "meta": "20% 할인",
+  "price": 23990,
+  "listPrice": 29990,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVRH3WrFQ",
+  "image": "images/15.jpg",
+  "keywords": [
+   "패딩",
+   "숏패딩",
+   "잠바",
+   "방수"
+  ]
+ },
+ {
+  "no": 16,
+  "name": "레드에셋 여성 겨울 목도리 체크 머플러",
+  "detail": "리뷰 1,578 · 평점 5.0",
+  "meta": "80% 할인",
+  "price": 7900,
+  "listPrice": 40000,
+  "cat": "scarf",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVSoj9nMW",
+  "image": "images/16.jpg",
+  "keywords": [
+   "목도리",
+   "머플러",
+   "체크목도리",
+   "여성"
+  ]
+ },
+ {
+  "no": 17,
+  "name": "룩플레인 도톰하고 부드러운 배색 오버핏 라운드 니트",
+  "detail": "리뷰 1,454 · 평점 4.5",
+  "meta": "31% 할인",
+  "price": 33800,
+  "listPrice": 49000,
+  "cat": "knit",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVSZuvhi8",
+  "image": "images/17.jpg",
+  "keywords": [
+   "니트",
+   "라운드니트",
+   "오버핏"
+  ]
+ },
+ {
+  "no": 18,
+  "name": "디아핏 남녀공용 방수 패딩 방한부츠",
+  "detail": "리뷰 1,289 · 평점 5.0",
+  "meta": "37% 할인",
+  "price": 16900,
+  "listPrice": 26900,
+  "cat": "shoes",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVTAmClki",
+  "image": "images/18.jpg",
+  "keywords": [
+   "방한부츠",
+   "부츠",
+   "방수",
+   "남녀공용"
+  ]
+ },
+ {
+  "no": 19,
+  "name": "뜨왈 빅사이즈 긴팔 감성 원피스 파자마 홈웨어",
+  "detail": "리뷰 1,266 · 평점 5.0",
+  "meta": "64% 할인",
+  "price": 17900,
+  "listPrice": 49900,
+  "cat": "homewear",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVUoI2bIq",
+  "image": "images/19.jpg",
+  "keywords": [
+   "홈웨어",
+   "파자마",
+   "원피스",
+   "빅사이즈"
+  ]
+ },
+ {
+  "no": 20,
+  "name": "Modern Fashion 여성 기모 방한화 패딩 앵클 부츠",
+  "detail": "리뷰 1,101 · 평점 4.5",
+  "meta": "39% 할인",
+  "price": 20020,
+  "listPrice": 32980,
+  "cat": "shoes",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVVmWNu6C",
+  "image": "images/20.jpg",
+  "keywords": [
+   "방한화",
+   "앵클부츠",
+   "패딩부츠",
+   "기모"
+  ]
+ },
+ {
+  "no": 21,
+  "name": "남자 방수 기모 패딩 점퍼 겨울 자켓 남성 잠바 탈부착 후드",
+  "detail": "리뷰 910 · 평점 4.0",
+  "meta": "27% 할인",
+  "price": 28900,
+  "listPrice": 39900,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVVNyVQuy",
+  "image": "images/21.jpg",
+  "keywords": [
+   "패딩점퍼",
+   "자켓",
+   "잠바",
+   "후드"
+  ]
+ },
+ {
+  "no": 22,
+  "name": "룩플레인 부드러운 루즈핏 헨리넥 반폴라 니트",
+  "detail": "리뷰 876 · 평점 4.5",
+  "meta": "31% 할인",
+  "price": 33800,
+  "listPrice": 49000,
+  "cat": "knit",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVWc6afLw",
+  "image": "images/22.jpg",
+  "keywords": [
+   "니트",
+   "헨리넥",
+   "반폴라"
+  ]
+ },
+ {
+  "no": 23,
+  "name": "NUNUHANA 남성 페이크 투피스 후드 쇼트 패딩 점퍼",
+  "detail": "리뷰 875 · 평점 4.5",
+  "meta": "40% 할인",
+  "price": 29800,
+  "listPrice": 49800,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVW3PY2cm",
+  "image": "images/23.jpg",
+  "keywords": [
+   "숏패딩",
+   "패딩점퍼",
+   "후드",
+   "2피스"
+  ]
+ },
+ {
+  "no": 24,
+  "name": "데일리앤 팔레트 여성 여리 가오리핏 보트넥 입술넥 니트",
+  "detail": "리뷰 776 · 평점 5.0",
+  "meta": "20% 할인",
+  "price": 20460,
+  "listPrice": 25600,
+  "cat": "knit",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVXF7xw04",
+  "image": "images/24.jpg",
+  "keywords": [
+   "니트",
+   "보트넥",
+   "여성니트"
+  ]
+ },
+ {
+  "no": 25,
+  "name": "모던스튜디오 여성용 브이넥 루즈핏 니트 빅사이즈",
+  "detail": "리뷰 773 · 평점 4.5",
+  "meta": "16% 할인",
+  "price": 28900,
+  "listPrice": 34800,
+  "cat": "knit",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVYoa3tHU",
+  "image": "images/25.jpg",
+  "keywords": [
+   "니트",
+   "브이넥",
+   "빅사이즈",
+   "루즈핏"
+  ]
+ },
+ {
+  "no": 26,
+  "name": "겨울 남성 패딩 오버핏 아우터 숏패딩 데일리",
+  "detail": "리뷰 616 · 평점 4.5",
+  "meta": "26% 할인",
+  "price": 16880,
+  "listPrice": 22880,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVY5Tbpm0",
+  "image": "images/26.jpg",
+  "keywords": [
+   "숏패딩",
+   "패딩",
+   "아우터",
+   "오버핏"
+  ]
+ },
+ {
+  "no": 27,
+  "name": "남성 패딩 베이직 빵빵한 보온 방풍 스탠드칼라 겨울 아우터",
+  "detail": "리뷰 562 · 평점 4.5",
+  "meta": "43% 할인",
+  "price": 16990,
+  "listPrice": 29990,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joVZJHQNB6",
+  "image": "images/27.jpg",
+  "keywords": [
+   "패딩",
+   "스탠드칼라",
+   "방풍",
+   "아우터"
+  ]
+ },
+ {
+  "no": 28,
+  "name": "보보니 남성용 겨울 방한 패딩 작업복",
+  "detail": "리뷰 524 · 평점 4.5",
+  "meta": "27% 할인",
+  "price": 29830,
+  "listPrice": 40930,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joV0m3Bma4",
+  "image": "images/28.jpg",
+  "keywords": [
+   "패딩",
+   "작업복",
+   "방한복"
+  ]
+ },
+ {
+  "no": 29,
+  "name": "룩플레인 국내생산 세련된 맨투맨 니트 카라 티셔츠",
+  "detail": "리뷰 408 · 평점 4.5",
+  "meta": "48% 할인",
+  "price": 23500,
+  "listPrice": 46000,
+  "cat": "knit",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joV0YJH4F2",
+  "image": "images/29.jpg",
+  "keywords": [
+   "맨투맨",
+   "니트",
+   "카라티"
+  ]
+ },
+ {
+  "no": 30,
+  "name": "스파오 남녀공용 베이직 푸퍼",
+  "detail": "리뷰 146 · 평점 5.0",
+  "meta": "35% 할인",
+  "price": 45130,
+  "listPrice": 69900,
+  "cat": "outer",
+  "checked": "2026-12-12",
+  "link": "https://link.coupang.com/a/joV1DcmEFM",
+  "image": "images/30.jpg",
+  "keywords": [
+   "푸퍼",
+   "패딩",
+   "스파오",
+   "남녀공용"
+  ]
+ },
+ {
+  "no": 31,
+  "name": "셰프초이스 칼집 돼지왕구이 1kg",
+  "detail": "리뷰 129,696 · 로켓프레시",
+  "meta": "33% 할인",
+  "price": 13940,
+  "listPrice": 20990,
+  "cat": "food",
+  "checked": "2026-12-14",
+  "link": "https://link.coupang.com/a/jtASzFk24y",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/241236724646443-d7e81f4a-234e-47dc-8765-e7cd557eb148.JPG",
+  "keywords": [
+   "돼지왕구이",
+   "칼집돼지",
+   "양념고기",
+   "셰프초이스",
+   "돼지고기"
+  ]
+ },
+ {
+  "no": 32,
+  "name": "은하수산 노르웨이 숙성한 연어회 200g",
+  "detail": "리뷰 34,466 · 로켓프레시",
+  "meta": "41% 할인",
+  "price": 14500,
+  "listPrice": 24900,
+  "cat": "food",
+  "checked": "2026-12-14",
+  "link": "https://link.coupang.com/a/jtCFeVzzMa",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37286947080818-e6efa0bf-bf5c-4802-88eb-f5364ad96049.jpg",
+  "keywords": [
+   "연어회",
+   "숙성연어",
+   "노르웨이연어",
+   "은하수산",
+   "연어"
+  ]
+ },
+ {
+  "no": 33,
+  "name": "셰프초이스 춘천식닭갈비 (냉장) 1kg",
+  "detail": "리뷰 165,763 · 로켓프레시",
+  "meta": "30% 할인",
+  "price": 12490,
+  "listPrice": 17990,
+  "cat": "food",
+  "checked": "2026-12-15",
+  "link": "https://link.coupang.com/a/juiArgvrWe",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/432581768170101-657aa282-9f1e-4ce8-af55-e3e08402b3d8.png",
+  "keywords": [
+   "닭갈비",
+   "춘천닭갈비",
+   "셰프초이스",
+   "닭요리"
+  ]
+ },
+ {
+  "no": 34,
+  "name": "풀무원 새콤달콤 국산콩 유부초밥 330g",
+  "detail": "리뷰 53,574 · 로켓프레시",
+  "meta": "31% 할인",
+  "price": 5480,
+  "listPrice": 7980,
+  "cat": "food",
+  "checked": "2026-12-15",
+  "link": "https://link.coupang.com/a/juMoPrj5mm",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1565248345646481-1ebf6135-5191-46ef-b781-785b9f75c6f7.jpg",
+  "keywords": [
+   "유부초밥",
+   "풀무원",
+   "국산콩",
+   "도시락"
+  ]
+ },
+ {
+  "no": 35,
+  "name": "비비고 총각김치 1.5kg",
+  "detail": "리뷰 49,617 · 로켓프레시",
+  "meta": "21% 할인",
+  "price": 17800,
+  "listPrice": 22500,
+  "cat": "food",
+  "checked": "2026-12-15",
+  "link": "https://link.coupang.com/a/jvftXPA8aW",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/996e/38e0bff7bb7b3eb34ecf1d2b53e02f29aca2042f075151ad0758312c28d6.jpg",
+  "keywords": [
+   "총각김치",
+   "비비고",
+   "알타리김치",
+   "김치"
+  ]
+ },
+ {
+  "no": 36,
+  "name": "쉬슬러 울트라 액티브 캡슐세제 100개입",
+  "detail": "리뷰 11,480 · 로켓배송",
+  "meta": "70% 할인",
+  "price": 7470,
+  "listPrice": 25000,
+  "cat": "living",
+  "checked": "2026-12-16",
+  "link": "https://link.coupang.com/a/jvZkA8tB4C",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/255016734160184-c4489941-00d0-4e7c-a42f-a23886235b54.png",
+  "keywords": [
+   "쉬슬러",
+   "캡슐세제",
+   "백개입"
+  ]
+ },
+ {
+  "no": 37,
+  "name": "아이리버 게이밍 헤드셋 EQwear-G7H",
+  "detail": "리뷰 6,150 · 로켓배송",
+  "meta": "33% 할인",
+  "price": 17890,
+  "listPrice": 26800,
+  "cat": "digital",
+  "checked": "2026-12-16",
+  "link": "https://link.coupang.com/a/jv1wyK8es0",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/8c58/240b3dfeba4fa89a59c7afbe048aed36c8056d2eeb961d638da87c294519.jpg",
+  "keywords": [
+   "아이리버",
+   "게이밍헤드셋",
+   "이큐웨어"
+  ]
+ },
+ {
+  "no": 38,
+  "name": "레시앙뜨 크리미 단모 사계절 러그",
+  "detail": "리뷰 5,960 · 로켓배송",
+  "meta": "64% 할인",
+  "price": 12400,
+  "listPrice": 35000,
+  "cat": "living",
+  "checked": "2026-12-16",
+  "link": "https://link.coupang.com/a/jv1xADmfsG",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4778784784126249-af4b1241-f979-462e-a2a5-0454cc57b7d1.jpg",
+  "keywords": [
+   "레시앙뜨",
+   "단모러그",
+   "사계절러그"
+  ]
+ },
+ {
+  "no": 39,
+  "name": "AHC 리뉴에이지 토탈 4종 세트",
+  "detail": "리뷰 12,835 · 로켓배송",
+  "meta": "79% 할인",
+  "price": 33400,
+  "listPrice": 160000,
+  "cat": "beauty",
+  "checked": "2026-12-16",
+  "link": "https://link.coupang.com/a/jv1zmVlFxA",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/55583439479394-f4e69b9c-4d4b-4203-a76d-e8d142a583e0.jpg",
+  "keywords": [
+   "AHC",
+   "리뉴에이지",
+   "아이크림"
+  ]
+ },
+ {
+  "no": 40,
+  "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 액체세제 리필 1.8L 2개",
+  "detail": "리뷰 15,040 · 와우할인",
+  "meta": "68% 할인",
+  "price": 13330,
+  "listPrice": 42400,
+  "cat": "living",
+  "checked": "2026-12-17",
+  "link": "https://link.coupang.com/a/jxAz900f0u",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/189aef0f-57fa-4e77-a011-7153b28a28f4828987507822547713.png",
+  "keywords": [
+   "퍼실",
+   "라벤더젤",
+   "초미세세탁"
+  ]
+ },
+ {
+  "no": 41,
+  "name": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 L",
+  "detail": "리뷰 80,911 · 와우할인",
+  "meta": "73% 할인",
+  "price": 21900,
+  "listPrice": 82300,
+  "cat": "digital",
+  "checked": "2026-12-17",
+  "link": "https://link.coupang.com/a/jxABEyHmwe",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213106184456189-3078eb08-02fd-42a5-b9d2-5d00d03628c8.jpg",
+  "keywords": [
+   "한일의료기",
+   "탄소열선",
+   "전기요"
+  ]
+ },
+ {
+  "no": 42,
+  "name": "락앤락 비스프리 모듈러 직사각 밀폐용기 2개",
+  "detail": "리뷰 15,257 · 와우할인",
+  "meta": "71% 할인",
+  "price": 8170,
+  "listPrice": 28550,
+  "cat": "living",
+  "checked": "2026-12-17",
+  "link": "https://link.coupang.com/a/jxAGhJVOA8",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37453580901071-1e0e3ee2-aa43-4d64-abc4-e1ef3ab88cc6.jpg",
+  "keywords": [
+   "비스프리",
+   "락앤락",
+   "밀폐용기"
+  ]
+ },
+ {
+  "no": 43,
+  "name": "프라임스톤 남자 기모 작업복 바지 겨울 카고 조거팬츠",
+  "detail": "리뷰 1,286 · 와우할인",
+  "meta": "67% 할인",
+  "price": 13270,
+  "listPrice": 40900,
+  "cat": "fashion",
+  "checked": "2026-12-17",
+  "link": "https://link.coupang.com/a/jxAH7GEfuK",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/afbe/0f7560667174a9bf23d4ef72ddaf6bd8f6a575d22c7cdb275b89718bb018.png",
+  "keywords": [
+   "프라임스톤",
+   "카고조거팬츠",
+   "기모바지"
+  ]
+ },
+ {
+  "no": 44,
+  "name": "아이깨끗해 항균 폼 핸드워시 레몬향 490ml 3개",
+  "detail": "리뷰 47,007 · 와우할인",
+  "meta": "62% 할인",
+  "price": 11280,
+  "listPrice": 30000,
+  "cat": "living",
+  "checked": "2026-12-18",
+  "link": "https://link.coupang.com/a/jzeqiCN6VU",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1743156704204238-9efd95af-5cae-4d01-9eb7-fc3c671fda51.jpg",
+  "keywords": [
+   "핸드워시",
+   "아이깨끗해",
+   "레몬향"
+  ]
+ },
+ {
+  "no": 45,
+  "name": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 2p",
+  "detail": "리뷰 469 · 와우할인",
+  "meta": "56% 할인",
+  "price": 27700,
+  "listPrice": 63800,
+  "cat": "digital",
+  "checked": "2026-12-18",
+  "link": "https://link.coupang.com/a/jzeu4kzFcW",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/19/14/1/007b0c0a-6def-4797-8980-17d57e762425.jpg",
+  "keywords": [
+   "손난로",
+   "단미",
+   "전기핫팩"
+  ]
+ },
+ {
+  "no": 46,
+  "name": "오슬로 아웃백 트래블 텀블러 900ml 아이보리",
+  "detail": "리뷰 14,901 · 와우할인",
+  "meta": "67% 할인",
+  "price": 23200,
+  "listPrice": 71250,
+  "cat": "living",
+  "checked": "2026-12-18",
+  "link": "https://link.coupang.com/a/jzevHcwqrs",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2620613081824479-801ebbd2-fb01-4e44-a8d4-3cc791d7e9a7.jpg",
+  "keywords": [
+   "오슬로",
+   "텀블러",
+   "트래블텀블러"
+  ]
+ },
+ {
+  "no": 47,
+  "name": "페이퍼플레인 여성용 겨울 방한 털 숏 부츠 PP1546",
+  "detail": "리뷰 1,407 · 와우할인",
+  "meta": "71% 할인",
+  "price": 17010,
+  "listPrice": 59900,
+  "cat": "shoes",
+  "checked": "2026-12-18",
+  "link": "https://link.coupang.com/a/jzewNx4q7M",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/23a7/3ca11a2d4c868a1f7fd749725e58941e3f207abbe9a8e6cb61063c9484ad.jpg",
+  "keywords": [
+   "PP1546",
+   "털숏부츠",
+   "페이퍼플레인여성"
+  ]
+ }
 ]
