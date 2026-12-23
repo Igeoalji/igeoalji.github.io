@@ -1208,23 +1208,98 @@
    "아토베리어365"
   ]
  },
-  {
-    "no": 70,
-    "name": "베네베딩 건빵 베개, 초코, 1개",
-    "detail": "리뷰 3,537 · 평점 4.5 · 와우할인",
-    "meta": "61% 할인",
-    "price": 8720,
-    "listPrice": 22900,
-    "cat": "living",
-    "checked": "2026-12-23",
-    "link": "https://link.coupang.com/a/jH4ckar6Zg",
-    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/l2qlpp9u/f1bcfbea11e943f2a38f03677f82f70b.jpg",
-    "keywords": [
-      "건빵베개",
-      "건빵",
-      "베개",
-      "건빵쿠션",
-      "베네베딩"
-    ]
-  }
+ {
+  "no": 70,
+  "name": "베네베딩 건빵 베개, 초코, 1개",
+  "detail": "리뷰 3,537 · 평점 4.5 · 와우할인",
+  "meta": "61% 할인",
+  "price": 8720,
+  "listPrice": 22900,
+  "cat": "living",
+  "checked": "2026-12-23",
+  "link": "https://link.coupang.com/a/jH4ckar6Zg",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/l2qlpp9u/f1bcfbea11e943f2a38f03677f82f70b.jpg",
+  "keywords": [
+   "건빵베개",
+   "건빵",
+   "베개",
+   "건빵쿠션",
+   "베네베딩"
+  ]
+ },
+ {
+  "no": 71,
+  "name": "홈리아 BLDC 무선 진공청소기, HA-330w, 화이트",
+  "detail": "리뷰 14,267 · 평점 5.0 · 와우할인",
+  "meta": "30% 할인",
+  "price": 102420,
+  "listPrice": 147800,
+  "cat": "digital",
+  "checked": "2026-12-24",
+  "link": "https://link.coupang.com/a/jJcPMSytUq",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2e96/139fb0bbb18f1d05265eaf124260e5451db213e82f9bcbaed79e5d350a55.png",
+  "keywords": [
+   "홈리아",
+   "무선청소기",
+   "진공청소기",
+   "스틱청소기",
+   "HA-330w"
+  ]
+ },
+ {
+  "no": 72,
+  "name": "코코도르 시그니처 디퓨저, 블랙체리, 200ml, 4개",
+  "detail": "리뷰 191,435 · 평점 4.5 · 와우할인",
+  "meta": "75% 할인",
+  "price": 17480,
+  "listPrice": 72800,
+  "cat": "living",
+  "checked": "2026-12-24",
+  "link": "https://link.coupang.com/a/jJcQT3lDFs",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/147629509846165-56b85a69-7176-489d-bd7f-9c6134c7691e.jpg",
+  "keywords": [
+   "코코도르",
+   "디퓨저",
+   "시그니처디퓨저",
+   "블랙체리",
+   "방향제"
+  ]
+ },
+ {
+  "no": 73,
+  "name": "퍼실 디스크 라벤더 맥스 캡슐세제, 36개입, 1개",
+  "detail": "리뷰 989 · 평점 5.0 · 와우할인",
+  "meta": "61% 할인",
+  "price": 15750,
+  "listPrice": 40900,
+  "cat": "living",
+  "checked": "2026-12-24",
+  "link": "https://link.coupang.com/a/jJcR0SdSVg",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/10/08/13/6/f7e78d47-011c-497f-80cc-a64d5d657b5c.jpg",
+  "keywords": [
+   "퍼실디스크",
+   "라벤더맥스",
+   "디스크캡슐세제",
+   "퍼실캡슐세제"
+  ]
+ },
+ {
+  "no": 74,
+  "name": "[비건뷰티] 달바 화이트 트러플 로얄 인텐시브 세럼, 160ml, 1개",
+  "detail": "리뷰 20,724 · 평점 5.0 · 와우할인",
+  "meta": "72% 할인",
+  "price": 19150,
+  "listPrice": 69000,
+  "cat": "beauty",
+  "checked": "2026-12-24",
+  "link": "https://link.coupang.com/a/jJcS7KG4zY",
+  "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/02/26/17/2/782f17f9-a35a-495e-8ad6-2a6bc752c8cc.jpg",
+  "keywords": [
+   "달바",
+   "화이트트러플",
+   "로얄세럼",
+   "달바세럼",
+   "인텐시브세럼"
+  ]
+ }
 ]
